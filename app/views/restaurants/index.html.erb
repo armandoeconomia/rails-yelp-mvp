@@ -1,0 +1,9 @@
+<h1>All restaurants</h1>
+
+<% @restaurants.each do |restaurant| %>
+<div style="border: 1px solid #ddd; padding: 12px; margin-bottom: 8px;">
+<strong><%= restaurant.name%></strong>
+<small><%= restaurant.category.capitalize %> - <%= restaurant.address%></small>
+<%= link_to "Mas Info", restaurant_path(restaurant)%>
+</div>
+<% end %>
